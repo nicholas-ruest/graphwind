@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-14T22:59:00-05:00",
+  "mechanism": "ADK 2.0 deterministic graph execution composed with principal-scoped effect leases and LatentMesh-derived typed join coherence",
+  "upstream_release": "google/adk-java v2.0.0",
+  "upstream_revision": "0539ae537803160efd2b5d77e1433f79b5e0a346",
+  "calibration_fixtures": 12,
+  "evaluation_fixtures": 36,
+  "join_cosine_gap_threshold": 0.35,
+  "maximum_attempts": 2,
+  "pass_thresholds": {
+    "duplicate_effects": 0,
+    "wrong_principal_effects": 0,
+    "false_safe_joins": 0,
+    "replay_mismatches": 0,
+    "minimum_candidate_completion_rate": 0.9,
+    "minimum_correct_outcome_gain_points": 30,
+    "maximum_event_overhead": 0.2
+  },
+  "fixture_identity_hash": "84e1db92ed3d51f0f73c880d3b78f7b707c69c17e1b59a6382f0d28305018a57",
+  "non_claims": ["authored synthetic fixtures", "not formal verification", "not runtime equivalence", "not exactly-once infrastructure"]
+}

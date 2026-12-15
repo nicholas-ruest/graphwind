@@ -1,0 +1,61 @@
+name: validate-and-deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.88.0
+        with:
+          targets: wasm32-unknown-unknown
+          components: rustfmt, clippy
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-audit,wasm-pack@0.15.1
+      - name: Install validation tools
+        run: sudo apt-get update && sudo apt-get install -y jq libxml2-utils ripgrep
+      - name: Install Playwright Chromium
+        working-directory: frontend
+        run: npx playwright install --with-deps chromium
+      - name: Run fixed validation
+        run: ./scripts/validate.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: graphwind-evidence-${{ github.sha }}
+          path: |
+            evidence/
+            assets/screenshots/
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: frontend/dist
+
+  deploy:
+    needs: validate
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy exact validated artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,13 @@
+[package]
+name="gw-integration-otel"
+version.workspace=true
+edition.workspace=true
+rust-version.workspace=true
+license-file.workspace=true
+authors.workspace=true
+repository.workspace=true
+[dependencies]
+gw-types.workspace=true
+opentelemetry = { version = "0.33.0", default-features = false, features = ["trace"] }
+serde.workspace=true
+thiserror.workspace=true

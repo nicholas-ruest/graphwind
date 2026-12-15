@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "count": 10,
+  "contexts": [
+    {"id":"workflow-design","aggregate":"WorkflowDraft","invariant":"unique bounded node and edge identities","events":["WorkflowAccepted"],"port":"DraftRepository"},
+    {"id":"graph-compilation","aggregate":"ExecutablePlan","invariant":"only declared routes become executable","events":["PlanCompiled"],"port":"AdkCompatibility"},
+    {"id":"principal-directory","aggregate":"PrincipalScope","invariant":"effect requires one declared ANS capability","events":["PrincipalResolved","PrincipalRejected"],"port":"AnsDirectory"},
+    {"id":"execution-scheduling","aggregate":"RunArm","invariant":"seed fixes causal order","events":["NodeScheduled"],"port":"ReadyQueue"},
+    {"id":"fault-laboratory","aggregate":"FaultCampaign","invariant":"fault fires only at declared target and phase","events":["FaultInjected"],"port":"ScenarioCatalog"},
+    {"id":"effect-leasing","aggregate":"EffectLedger","invariant":"one commit per identity-scoped effect key","events":["EffectCommitted","DuplicateRejected"],"port":"EffectTarget"},
+    {"id":"join-coherence","aggregate":"JoinWindow","invariant":"typed coherent predecessors only","events":["JoinAdmitted","JoinAbstained"],"port":"LatentMeshAlignment"},
+    {"id":"repair-promotion","aggregate":"MutationTransaction","invariant":"applied mutation has exact inverse","events":["RepairApplied","RepairReverted"],"port":"AutogenousMutation"},
+    {"id":"evidence-replay","aggregate":"TraceReceipt","invariant":"replay reproduces ordinal and digest","events":["ReceiptMinted"],"port":"TraceExporter"},
+    {"id":"workspace-evaluation","aggregate":"AcceptedWorkspace","invariant":"rejection preserves accepted state and held-out remains disjoint","events":["WorkspaceRestored","BenchmarkClosed"],"port":"WorkspaceStore"}
+  ]
+}

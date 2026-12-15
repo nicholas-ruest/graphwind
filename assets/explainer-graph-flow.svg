@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Matched graph execution</title><desc id="desc">Baseline and candidate pulses traverse the same four workflow nodes while a fault bends the baseline path.</desc>
+  <rect width="960" height="300" rx="28" fill="#07131d"/><g fill="none" stroke="#28414b" stroke-width="2"><path d="M130 105H830"/><path d="M130 205H830"/></g>
+  <g fill="#0d222c" stroke="#43616a"><rect x="90" y="70" width="120" height="170" rx="18"/><rect x="310" y="70" width="120" height="170" rx="18"/><rect x="530" y="70" width="120" height="170" rx="18"/><rect x="750" y="70" width="120" height="170" rx="18"/></g>
+  <g fill="#c8d9da" font-family="system-ui" font-size="16" text-anchor="middle"><text x="150" y="165">Classify</text><text x="370" y="165">Route</text><text x="590" y="165">Effect</text><text x="810" y="165">Notify</text></g>
+  <circle r="9" fill="#ff806d"><animateMotion dur="5s" repeatCount="indefinite" path="M130 105H480C560 105 490 40 590 105H830"/></circle>
+  <circle r="9" fill="#65f4e0"><animateMotion dur="5s" repeatCount="indefinite" path="M130 205H830"/></circle>
+  <text x="90" y="38" fill="#8da6a9" font-family="monospace" font-size="14">SAME GRAPH · SAME FAULT · TWO EXECUTION POLICIES</text>
+</svg>

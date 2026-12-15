@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Typed join coherence</title><desc id="desc">Two branch-state vectors converge on a join lens; coherent vectors pass while a stale vector makes the lens split and abstain.</desc>
+  <rect width="960" height="300" rx="28" fill="#07131d"/><path d="M90 85H360L500 150" fill="none" stroke="#65f4e0" stroke-width="3"/><path d="M90 215H360L500 150" fill="none" stroke="#b09cff" stroke-width="3"/>
+  <g transform="translate(510 150)"><path d="M-55-80Q30-55 55 0Q30 55-55 80Q-8 32-8 0Q-8-32-55-80" fill="#102d35" stroke="#65f4e0" stroke-width="3"><animate attributeName="d" values="M-55-80Q30-55 55 0Q30 55-55 80Q-8 32-8 0Q-8-32-55-80;M-55-80Q10-30 75-18Q10 30-55 80Q-2 25-8 0Q-2-25-55-80;M-55-80Q30-55 55 0Q30 55-55 80Q-8 32-8 0Q-8-32-55-80" dur="6s" repeatCount="indefinite"/></path></g>
+  <path d="M565 150H870" stroke="#65f4e0" stroke-width="3" stroke-dasharray="10 8"/><text x="90" y="52" fill="#65f4e0" font-family="monospace" font-size="13">SCHEMA A · VECTOR [0.8, 0.2]</text><text x="90" y="252" fill="#b09cff" font-family="monospace" font-size="13">SCHEMA A · VECTOR [0.1, 0.9]</text><text x="650" y="125" fill="#e7f4f4" font-family="monospace" font-size="13">PASS OR ABSTAIN</text>
+  <circle r="8" fill="#65f4e0"><animateMotion dur="4s" repeatCount="indefinite" path="M90 85H360L500 150H870"/></circle><circle r="8" fill="#b09cff"><animateMotion dur="4s" repeatCount="indefinite" path="M90 215H360L500 150"/></circle>
+</svg>

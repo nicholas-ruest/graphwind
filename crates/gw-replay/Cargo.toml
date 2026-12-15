@@ -1,0 +1,12 @@
+[package]
+name="gw-replay"
+version.workspace=true
+edition.workspace=true
+rust-version.workspace=true
+license-file.workspace=true
+authors.workspace=true
+repository.workspace=true
+[dependencies]
+gw-types.workspace=true
+gw-evidence.workspace=true
+thiserror.workspace=true

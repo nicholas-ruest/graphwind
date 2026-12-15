@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Identity-scoped effect lease</title><desc id="desc">A repeated refund attempt reaches the same lease ring and is rejected before a second effect commits.</desc>
+  <rect width="960" height="300" rx="28" fill="#07131d"/><circle cx="480" cy="150" r="82" fill="#0c222b" stroke="#65f4e0" stroke-width="3"/><circle cx="480" cy="150" r="54" fill="none" stroke="#2c615d" stroke-dasharray="7 8"><animateTransform attributeName="transform" type="rotate" from="0 480 150" to="360 480 150" dur="12s" repeatCount="indefinite"/></circle>
+  <text x="480" y="140" fill="#e7f4f4" text-anchor="middle" font-family="system-ui" font-size="18">refund:42</text><text x="480" y="168" fill="#65f4e0" text-anchor="middle" font-family="monospace" font-size="13">did:ans:billing</text>
+  <path d="M80 105H388" stroke="#b09cff" stroke-width="3"/><circle r="10" fill="#b09cff"><animateMotion dur="3s" repeatCount="indefinite" path="M80 105H388"/></circle><text x="80" y="82" fill="#b09cff" font-family="monospace" font-size="13">FIRST ATTEMPT</text>
+  <path d="M80 215H365Q405 215 405 175" stroke="#ff806d" stroke-width="3" fill="none" stroke-dasharray="8 7"/><circle r="10" fill="#ff806d"><animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" path="M80 215H365Q405 215 405 175"/></circle><text x="80" y="250" fill="#ff806d" font-family="monospace" font-size="13">RETRY · SAME IDENTITY · REJECT</text>
+  <path d="M562 150H880" stroke="#65f4e0" stroke-width="3"/><text x="690" y="128" fill="#65f4e0" font-family="monospace" font-size="13">ONE COMMIT RECEIPT</text>
+</svg>

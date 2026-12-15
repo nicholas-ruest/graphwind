@@ -1,0 +1,14 @@
+[package]
+name="gw-integration-adk"
+version.workspace=true
+edition.workspace=true
+rust-version.workspace=true
+license-file.workspace=true
+authors.workspace=true
+repository.workspace=true
+[dependencies]
+gw-types.workspace=true
+gw-routing.workspace=true
+serde.workspace=true
+serde_json.workspace=true
+thiserror.workspace=true

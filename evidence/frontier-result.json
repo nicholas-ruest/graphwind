@@ -1,0 +1,18 @@
+{
+  "calibration_fixtures": 12,
+  "fixtures": 36,
+  "distinct_fixture_digests": 36,
+  "baseline_correct": 12,
+  "candidate_correct": 36,
+  "correct_outcome_gain_points": 66.67,
+  "duplicate_effects": 0,
+  "wrong_principal_effects": 0,
+  "false_safe_joins": 0,
+  "infeasible_abstentions": 12,
+  "replay_mismatches": 0,
+  "telemetry_projection_failures": 0,
+  "candidate_completion_rate": 1.0,
+  "event_overhead": -0.16216216216216217,
+  "fixture_hash": "84e1db92ed3d51f0f73c880d3b78f7b707c69c17e1b59a6382f0d28305018a57",
+  "passed": true
+}
