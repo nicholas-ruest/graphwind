@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
       - uses: dtolnay/rust-toolchain@1.88.0
@@ -33,9 +33,12 @@ jobs:
           tool: cargo-audit,wasm-pack@0.15.1
       - name: Install validation tools
         run: sudo apt-get update && sudo apt-get install -y jq libxml2-utils ripgrep
+      - name: Install frozen frontend dependencies
+        working-directory: frontend
+        run: npm ci
       - name: Install Playwright Chromium
         working-directory: frontend
-        run: npx --yes playwright@1.57.0 install --with-deps chromium
+        run: npx playwright install --with-deps chromium
       - name: Run fixed validation
         run: ./scripts/validate.sh
       - uses: actions/upload-artifact@v4
