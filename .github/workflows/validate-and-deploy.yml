@@ -18,7 +18,7 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - uses: dtolnay/rust-toolchain@1.88.0
         with:
           targets: wasm32-unknown-unknown
@@ -35,7 +35,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y jq libxml2-utils ripgrep
       - name: Install Playwright Chromium
         working-directory: frontend
-        run: npx playwright install --with-deps chromium
+        run: npx --yes playwright@1.57.0 install --with-deps chromium
       - name: Run fixed validation
         run: ./scripts/validate.sh
       - uses: actions/upload-artifact@v4
